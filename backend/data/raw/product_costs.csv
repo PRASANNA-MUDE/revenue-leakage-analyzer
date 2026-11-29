@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_cogs
+PROD-101,4K Action Camera Pro,Electronics,6450.0
+PROD-102,Wireless ANC Earbuds,Electronics,1383.48
+PROD-103,Smart Fitness Watch,Electronics,1761.13
+PROD-104,Mechanical Gaming Keyboard,Electronics,1515.99
+PROD-105,27W GaN Fast Charger,Electronics,427.92
+PROD-106,Portable Bluetooth Speaker,Electronics,1082.53
+PROD-107,10000mAh Power Bank,Electronics,572.21
+PROD-108,USB-C Multiport Hub,Electronics,698.95
+PROD-109,Smart Wi-Fi Plug Set,Electronics,473.22
+PROD-110,HD Webcam Ringlight,Electronics,946.01
+PROD-111,Ergonomic Wireless Mouse,Electronics,517.89
+PROD-112,Noise-Cancelling Headphones,Electronics,2364.44
+PROD-113,Designer Heavy Parka,Apparel,3550.0
+PROD-114,Supima Cotton Crew Tee,Apparel,345.63
+PROD-115,Slim Fit Stretch Chinos,Apparel,731.74
+PROD-116,Linen Resort Shirt,Apparel,645.25
+PROD-117,Merino Wool Pullover,Apparel,1122.12
+PROD-118,Athletic Running Shorts,Apparel,353.8
+PROD-119,Classic Denim Jacket,Apparel,1212.82
+PROD-120,Tailored Formal Trousers,Apparel,853.63
+PROD-121,Breathable Polo T-Shirt,Apparel,442.75
+PROD-122,Quilted Sleeveless Vest,Apparel,758.41
+PROD-123,Loungewear Joggers,Apparel,481.42
+PROD-124,Cotton Oxford Shirt,Apparel,620.7
+PROD-125,Cast Iron Dutch Oven Set,Home & Kitchen,4150.0
+PROD-126,Stainless Steel French Press,Home & Kitchen,590.79
+PROD-127,Borosilicate Meal Prep Set,Home & Kitchen,448.66
+PROD-128,Digital Kitchen Scale,Home & Kitchen,337.86
+PROD-129,Bamboo Chopping Board,Home & Kitchen,294.3
+PROD-130,Electric Milk Frother,Home & Kitchen,416.76
+PROD-131,Ceramic Dinnerware 6-Pc,Home & Kitchen,1128.53
+PROD-132,Vacuum Insulated Flask,Home & Kitchen,402.51
+PROD-133,Microfiber Bath Towel Set,Home & Kitchen,477.41
+PROD-134,Aroma Diffuser Lamp,Home & Kitchen,639.21
+PROD-135,Non-Stick Kadhai with Lid,Home & Kitchen,776.5
+PROD-136,Cotton Bedsheet Queen,Home & Kitchen,695.89
+PROD-137,Vitamin C Radiance Serum,Beauty,293.31
+PROD-138,Hyaluronic Acid Moisturizer,Beauty,329.27
+PROD-139,SPF 50 Matte Sunscreen,Beauty,238.73
+PROD-140,Niacinamide Clarifying Toner,Beauty,218.72
+PROD-141,Keratin Repair Hair Mask,Beauty,317.87
+PROD-142,Rosewater Facial Mist,Beauty,177.26
+PROD-143,Charcoal Detox Clay Mask,Beauty,253.45
+PROD-144,Argan Oil Hair Serum,Beauty,274.12
+PROD-145,Matte Liquid Lip Duo,Beauty,253.73
+PROD-146,Gentle Oat Cleanser,Beauty,209.6
+PROD-147,Under-Eye Peptide Gel,Beauty,333.89
+PROD-148,Sandalwood Body Wash,Beauty,225.66
+PROD-149,Full-Grain Leather Wallet,Accessories,478.96
+PROD-150,Polarized Aviator Sunglasses,Accessories,582.55
+PROD-151,Anti-Theft Laptop Backpack,Accessories,997.41
+PROD-152,Minimalist Analog Watch,Accessories,1126.9
+PROD-153,Canvas Weekender Duffel,Accessories,1069.07
+PROD-154,Braided Leather Belt,Accessories,345.09
+PROD-155,RFID Travel Passport Holder,Accessories,305.8
+PROD-156,Silicone Sport Watch Band,Accessories,177.35
+PROD-157,Microfiber Gym Towel Pouch,Accessories,205.4
+PROD-158,Padded Tech Organizer,Accessories,441.45
+PROD-159,Foldable UV Umbrella,Accessories,288.3
+PROD-160,Stainless Keychain Carabiner,Accessories,147.52
